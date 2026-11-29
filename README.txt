@@ -13,6 +13,6 @@ CONTACT FORM:
   Until you do this, the form opens the visitor's email app instead.
 
 GITHUB PAGES:
-  1. New repository on GitHub (e.g. areba-iqbal653.github.io or "portfolio").
+  1. New repository on GitHub (e.g. areeba-iqbal653.github.io or "portfolio").
   2. Upload everything inside this folder (index.html must be at the top level).
   3. Settings -> Pages -> Deploy from branch: main, folder: / (root) -> Save.
